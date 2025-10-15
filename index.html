@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The walking dead fanpage</title>
+</head>
+<body>
+  <head><h1>The walking dead fanpage</h1></head>
+  <main>
+    <section id="personajes">
+      <h2>Personajes</h2>
+      <div id="lista-personajes"></div>
+    </section>
+    <script>
+      fetch('personajes.json')
+        .then(response => response.json())
+        .then(data => {
+          const listaPersonajes = document.getElementById('lista-personajes');
+          data.forEach(personaje => {
+            const personajeDiv = document.createElement('div');
+            personajeDiv.innerHTML = `
+              <h3>${personaje.nombre}</h3>
+              <img src="${personaje.imagen}" alt="${personaje.nombre}" style="width:200px;height:auto;">
+              <p><strong>Primera Aparición:</strong> ${personaje.primera_aparicion}</p>
+              <p><strong>Estado:</strong> ${personaje.estado}</p>
+              <p><strong>Edad:</strong> ${personaje.edad}</p>
+            `;
+            listaPersonajes.appendChild(personajeDiv);
+          });
+        })
+        .catch(error => console.error('Error al cargar los personajes:', error));
+    </script>
+  </main>
+  <footer><p>Derechos reservados</p></footer>
+</body>
+</html>

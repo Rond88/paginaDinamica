@@ -1,0 +1,212 @@
+[
+  {
+    "nombre": "Rick Grimes",
+    "primera_aparicion": "Days Gone Bye",
+    "estado": "Desaparecido",
+    "edad": "40s",
+    "imagen": "https://www.nicepng.com/png/detail/184-1840902_rick-grimes-transparent-rick-grimes.png"
+  },
+  {
+    "nombre": "Daryl Dixon",
+    "primera_aparicion": "Tell It to the Frogs",
+    "estado": "Vivo",
+    "edad": "50s",
+    "imagen": "https://www.nicepng.com/png/detail/216-2166804_walking-dead-daryl-png-walking-dead-daryl-transparent.png"
+  },
+  {
+    "nombre": "Michonne",
+    "primera_aparicion": "Beside the Dying Fire",
+    "estado": "Desaparecida",
+    "edad": "30s",
+    "imagen": "https://www.nicepng.com/png/detail/157-1579425_the-walking-dead-walking-dead-michonne-10-inch.png"
+  },
+  {
+    "nombre": "Glenn Rhee",
+    "primera_aparicion": "Guts",
+    "estado": "Muerto",
+    "edad": "20s",
+    "imagen": "https://i.pinimg.com/736x/64/da/ef/64daefd93172281eb4e8525feb292570.jpg"
+  },
+  {
+    "nombre": "Carl Grimes",
+    "primera_aparicion": "Days Gone Bye",
+    "estado": "Muerto",
+    "edad": "10s-20s",
+    "imagen": "url_de_la_imagen_de_carl"
+  },
+  {
+    "nombre": "Negan",
+    "primera_aparicion": "Last Day on Earth",
+    "estado": "Vivo",
+    "edad": "50s",
+    "imagen": "url_de_la_imagen_de_negan"
+  },
+  {
+    "nombre": "Maggie Greene",
+    "primera_aparicion": "Bloodletting",
+    "estado": "Viva",
+    "edad": "30s",
+    "imagen": "url_de_la_imagen_de_maggie"
+  },
+  {
+    "nombre": "Carol Peletier",
+    "primera_aparicion": "Tell It to the Frogs",
+    "estado": "Viva",
+    "edad": "50s",
+    "imagen": "url_de_la_imagen_de_carol"
+  },
+   {
+    "nombre": "Abraham Ford",
+    "primera_aparicion": "Self Help",
+    "estado": "Muerto",
+    "edad": "40s",
+    "imagen": "url_de_la_imagen_de_abraham"
+  },
+  {
+    "nombre": "Sasha Williams",
+    "primera_aparicion": "Alone",
+    "estado": "Muerta",
+    "edad": "20s",
+    "imagen": "url_de_la_imagen_de_sasha"
+  },
+  {
+    "nombre": "Rosita Espinosa",
+    "primera_aparicion": "Strangers",
+    "estado": "Muerta",
+    "edad": "30s",
+    "imagen": "url_de_la_imagen_de_rosita"
+  },
+  {
+    "nombre": "Eugene Porter",
+    "primera_aparicion": "Self Help",
+    "estado": "Vivo",
+    "edad": "40s",
+    "imagen": "url_de_la_imagen_de_eugene"
+  },
+  {
+    "nombre": "Gabriel Stokes",
+    "primera_aparicion": "Strangers",
+    "estado": "Muerto",
+    "edad": "40s",
+    "imagen": "url_de_la_imagen_de_gabriel"
+  },
+  {
+    "nombre": "Tara Chambler",
+    "primera_aparicion": "Dead Weight",
+    "estado": "Muerta",
+    "edad": "20s",
+    "imagen": "url_de_la_imagen_de_tara"
+  },
+  {
+    "nombre": "Enid",
+    "primera_aparicion": "Forget",
+    "estado": "Muerta",
+    "edad": "10s",
+    "imagen": "url_de_la_imagen_de_enid"
+  },
+  {
+    "nombre": "Henry",
+    "primera_aparicion": "The Key",
+    "estado": "Muerto",
+    "edad": "10s",
+    "imagen": "url_de_la_imagen_de_henry"
+  },
+  {
+    "nombre": "Jesus",
+    "primera_aparicion": "The Next World",
+    "estado": "Muerto",
+    "edad": "30s",
+    "imagen": "url_de_la_imagen_de_jesus"
+  },
+  {
+    "nombre": "Gregory",
+    "primera_aparicion": "Knots Untie",
+    "estado": "Muerto",
+    "edad": "60s",
+    "imagen": "url_de_la_imagen_de_gregory"
+  },
+  {
+    "nombre": "Simon",
+    "primera_aparicion": "Sing Me a Song",
+    "estado": "Muerto",
+    "edad": "40s",
+    "imagen": "url_de_la_imagen_de_simon"
+  },
+  {
+    "nombre": "Dwight",
+    "primera_aparicion": "Always Accountable",
+    "estado": "Desaparecido",
+    "edad": "30s",
+    "imagen": "url_de_la_imagen_de_dwight"
+  },
+  {
+    "nombre": "Alpha",
+    "primera_aparicion": "Guardians",
+    "estado": "Muerta",
+    "edad": "40s",
+    "imagen": "url_de_la_imagen_de_alpha"
+  },
+  {
+    "nombre": "Beta",
+    "primera_aparicion": "Guardians",
+    "estado": "Muerto",
+    "edad": "40s",
+    "imagen": "url_de_la_imagen_de_beta"
+  },
+  {
+    "nombre": "Lydia",
+    "primera_aparicion": "Adaptation",
+    "estado": "Viva",
+    "edad": "10s",
+    "imagen": "url_de_la_imagen_de_lydia"
+  },
+   {
+    "nombre": "Ezekiel",
+    "primera_aparicion": "The Well",
+    "estado": "Vivo",
+    "edad": "50s",
+    "imagen": "url_de_la_imagen_de_ezekiel"
+  },
+  {
+    "nombre": "Jerry",
+    "primera_aparicion": "New Best Friends",
+    "estado": "Vivo",
+    "edad": "30s",
+    "imagen": "url_de_la_imagen_de_jerry"
+  },
+  {
+    "nombre": "Morgan Jones",
+    "primera_aparicion": "Days Gone Bye",
+    "estado": "Vivo",
+    "edad": "40s",
+    "imagen": "url_de_la_imagen_de_morgan"
+  },
+  {
+    "nombre": "Jadis",
+    "primera_aparicion": "New Best Friends",
+    "estado": "Desaparecida",
+    "edad": "30s",
+    "imagen": "url_de_la_imagen_de_jadis"
+  },
+  {
+    "nombre": "Aaron",
+    "primera_aparicion": "The Distance",
+    "estado": "Vivo",
+    "edad": "30s",
+    "imagen": "url_de_la_imagen_de_aaron"
+  },
+  {
+    "nombre": "Connie",
+    "primera_aparicion": "Evolution",
+    "estado": "Viva",
+    "edad": "30s",
+    "imagen": "url_de_la_imagen_de_connie"
+  },
+  {
+    "nombre": "Kelly",
+    "primera_aparicion": "Bounty",
+    "estado": "Viva",
+    "edad": "20s",
+    "imagen": "url_de_la_imagen_de_kelly"
+  }
+]
